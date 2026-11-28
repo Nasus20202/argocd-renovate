@@ -13,6 +13,7 @@
   "automergeStrategy": "rebase",
   "platformAutomerge": true,
   "rebaseWhen": "conflicted",
+  "separateMajorMinor": true,
   "separateMultipleMajor": true,
   "additionalBranchPrefix": "{{packageFile}}/",
   "commitMessageSuffix": "in {{packageFile}}",
